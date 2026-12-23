@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# 虚拟环境
+.venv/
+venv/
+
+# 环境变量与本地数据库
+.env
+db.sqlite3
+
+# Django 收集的静态文件
+staticfiles/
+
+# 本地临时文件
+.tmp/
+.testlibs/
+
+# 编辑器与系统文件
+.idea/
+.vscode/
+.DS_Store
+*.log
